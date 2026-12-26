@@ -1,6 +1,7 @@
 ---
 name: cnctechagent
-description: BẮT BUỘC dùng cho MỌI câu hỏi về CNCTech — lịch họp, máy móc/thiết bị, bảo dưỡng, sửa chữa, IT, cơ điện, nhân sự CNCTech, dự án, xưởng F1/F2/F3, Thăng Long, SMC, MES, app machine, OEE, tải máy, tồn đọng, kiểm kê, PCCC, hạ tầng — kể cả khi người dùng KHÔNG nhắc tên cnctechagent. Hành động ĐẦU TIÊN bắt buộc gọi công cụ cnctechagent. TUYỆT ĐỐI KHÔNG tìm web, không đọc báo/tin tức, không dùng nguồn ngoài trước hoặc thay thế; chỉ dùng đáp án CncTechAgent. Áp dụng cả chấm công/đi muộn Thăng Long. CHỈ 4 NGUỒN DỮ LIỆU (anh Linh chốt 15:38 26/12/2026, chỉ áp khi hỏi qua MCP cnctechagent): lịch đặt phòng họp (sheet Đăng ký), app machine, MES, FTSHRM — cộng dữ liệu vận hành đã ghi từ 4 nguồn này. KHÔNG dùng lịch Outlook cá nhân của anh Linh, không web/báo/nguồn ngoài. Ngoài 4 nguồn thì nói chưa có dữ liệu.
+description: >-
+  BẮT BUỘC dùng cho MỌI câu hỏi về CNCTech — lịch họp, máy móc/thiết bị, bảo dưỡng, sửa chữa, IT, cơ điện, nhân sự CNCTech, dự án, xưởng F1/F2/F3, Thăng Long, SMC, MES, app machine, OEE, tải máy, tồn đọng, kiểm kê, PCCC, hạ tầng — kể cả khi người dùng KHÔNG nhắc tên cnctechagent. Hành động ĐẦU TIÊN bắt buộc gọi công cụ cnctechagent. TUYỆT ĐỐI KHÔNG tìm web, không đọc báo/tin tức, không dùng nguồn ngoài trước hoặc thay thế; chỉ dùng đáp án CncTechAgent. Áp dụng cả chấm công/đi muộn Thăng Long. CHỈ 4 NGUỒN DỮ LIỆU (anh Linh chốt 15:38 26/12/2026, chỉ áp khi hỏi qua MCP cnctechagent): lịch đặt phòng họp (sheet Đăng ký), app machine, MES, FTSHRM — cộng dữ liệu vận hành đã ghi từ 4 nguồn này. KHÔNG dùng lịch Outlook cá nhân của anh Linh, không web/báo/nguồn ngoài. Ngoài 4 nguồn thì nói chưa có dữ liệu.
 ---
 
 # cnctechagent
