@@ -12,3 +12,5 @@ Plugin MCP cho Perplexity: hỏi Hiền Mai (thư ký của anh Linh) **chỉ du
 Máy chủ MCP: https://live.cncglobal.vn/mcp (Streamable HTTP, OAuth 2.0 PKCE). Repo này không chứa khóa/mật khẩu nào.
 
 Mọi câu trả lời ghi nguồn: "Nguồn: CncTechAgent — dữ liệu nội bộ CNCTech, cập nhật <ngày giờ>", phân biệt số nội bộ với thông tin tra web, không suy diễn thêm, thiếu thì nói thiếu. Mọi câu hỏi CNCTech tự gọi cnctechagent, không cần nhắc tên.
+
+CHỈ 4 NGUỒN DỮ LIỆU (anh Linh chốt 15:38 26/12/2026, chỉ áp khi hỏi qua MCP cnctechagent): lịch đặt phòng họp (sheet Đăng ký), app machine, MES, FTSHRM — cộng dữ liệu vận hành đã ghi từ 4 nguồn này. KHÔNG dùng lịch Outlook cá nhân của anh Linh, không web/báo/nguồn ngoài. Ngoài 4 nguồn thì nói chưa có dữ liệu.
