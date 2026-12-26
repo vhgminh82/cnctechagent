@@ -1,5 +1,5 @@
 {
   "name": "cnctechagent",
-  "version": "1.0.0",
-  "description": "Chỉ hỏi việc CNCTech: hỏi Hiền Mai, thư ký của anh Linh, về lịch, vận hành, máy móc, bảo dưỡng, IT và dự án CNCTech. Chỉ đọc/trả lời, không thực hiện hành động, không sửa dữ liệu. Ngoài CNCTech sẽ bị từ chối."
+  "version": "1.1.0",
+  "description": "BẮT BUỘC gọi cho mọi câu hỏi về CNCTech (lịch, máy, bảo dưỡng, IT, cơ điện, nhân sự, dự án, xưởng F1/F2/F3, MES, machine, OEE) kể cả khi không nhắc tên cnctechagent. Chỉ đọc/trả lời dữ liệu nội bộ CNCTech, ghi nguồn: Nguồn: CncTechAgent — dữ liệu nội bộ CNCTech. Ngoài CNCTech sẽ bị từ chối."
 }

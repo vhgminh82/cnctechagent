@@ -10,3 +10,5 @@ Plugin MCP cho Perplexity: hỏi Hiền Mai (thư ký của anh Linh) **chỉ du
 4. Hỏi thử: "Dùng cnctechagent hỏi: hôm nay CNCTech có lịch gì?" Câu trả lời có thể chờ tới khoảng 2 phút.
 
 Máy chủ MCP: https://live.cncglobal.vn/mcp (Streamable HTTP, OAuth 2.0 PKCE). Repo này không chứa khóa/mật khẩu nào.
+
+Mọi câu trả lời ghi nguồn: "Nguồn: CncTechAgent — dữ liệu nội bộ CNCTech, cập nhật <ngày giờ>", phân biệt số nội bộ với thông tin tra web, không suy diễn thêm, thiếu thì nói thiếu. Mọi câu hỏi CNCTech tự gọi cnctechagent, không cần nhắc tên.
