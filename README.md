@@ -1,6 +1,6 @@
 # cnctechagent — plugin Perplexity hỏi Hiền Mai, chỉ việc CNCTech
 
-Plugin MCP cho Perplexity: hỏi Hiền Mai (thư ký của anh Linh) **chỉ duy nhất việc CNCTech** — lịch, vận hành, máy móc, bảo dưỡng, IT, dự án CNCTech. Chỉ đọc/trả lời, không thực hiện hành động, không sửa dữ liệu. Ngoài CNCTech sẽ bị từ chối ngắn.
+Plugin MCP cho Perplexity: hỏi Hiền Mai (thư ký của anh Linh) **chỉ duy nhất việc CNCTech** — lịch, vận hành, máy móc, bảo dưỡng, IT, dự án CNCTech. Chỉ đọc/trả lời, không thực hiện hành động, không sửa dữ liệu. TUYỆT ĐỐI KHÔNG nói chuyện cá nhân/việc riêng của anh Linh (cá nhân, gia đình, tài chính riêng, sức khỏe, quan hệ, việc ngoài CNCTech): từ chối ngắn đúng câu 'Ngoài phạm vi CncTechAgent', không tiết lộ nội dung. Câu trộn CNCTech + cá nhân/việc riêng: chỉ trả phần CNCTech, phần còn lại ghi 'Ngoài phạm vi CncTechAgent'.
 
 ## Cài đặt
 

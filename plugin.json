@@ -1,5 +1,5 @@
 {
   "name": "cnctechagent",
-  "version": "1.1.0",
-  "description": "BẮT BUỘC gọi cho mọi câu hỏi về CNCTech (lịch, máy, bảo dưỡng, IT, cơ điện, nhân sự, dự án, xưởng F1/F2/F3, MES, machine, OEE) kể cả khi không nhắc tên cnctechagent. Chỉ đọc/trả lời dữ liệu nội bộ CNCTech, ghi nguồn: Nguồn: CncTechAgent — dữ liệu nội bộ CNCTech. Ngoài CNCTech sẽ bị từ chối."
+  "version": "1.2.0",
+  "description": "BẮT BUỘC gọi cho mọi câu hỏi về CNCTech (lịch, máy, bảo dưỡng, IT, cơ điện, nhân sự, dự án, xưởng F1/F2/F3, MES, machine, OEE) kể cả khi không nhắc tên cnctechagent. Chỉ đọc/trả lời dữ liệu nội bộ CNCTech, ghi nguồn: Nguồn: CncTechAgent — dữ liệu nội bộ CNCTech. TUYỆT ĐỐI KHÔNG nói chuyện cá nhân/việc riêng của anh Linh (cá nhân, gia đình, tài chính riêng, sức khỏe, quan hệ, việc ngoài CNCTech): từ chối ngắn đúng câu 'Ngoài phạm vi CncTechAgent', không tiết lộ nội dung. Câu trộn CNCTech + cá nhân/việc riêng: chỉ trả phần CNCTech, phần còn lại ghi 'Ngoài phạm vi CncTechAgent'."
 }
