@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cnctechagent": {
+      "type": "streamable-http",
+      "url": "https://live.cncglobal.vn/mcp"
+    }
+  }
+}
