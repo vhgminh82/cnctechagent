@@ -1,5 +1,6 @@
 ---
 name: cnctechagent
+description: "CNCTech internal data agent"
 ---
 
 # cnctechagent
